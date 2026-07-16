@@ -1,0 +1,9 @@
+.container{
+    max-width:900px;
+    min-height:calc(100vh - 200px);
+    padding-bottom:40px;
+}
+
+.card{
+    border:none;
+}

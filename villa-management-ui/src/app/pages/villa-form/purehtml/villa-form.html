@@ -1,0 +1,77 @@
+<div class="container my-5">
+
+    <h2 class="mb-4">Add New Villa</h2>
+
+    <form (ngSubmit)="saveVilla()">
+
+        <div class="mb-3">
+            <label>Name</label>
+            <input
+                type="text"
+                class="form-control"
+                [(ngModel)]="villa.name"
+                name="name">
+        </div>
+
+        <div class="mb-3">
+            <label>Occupancy</label>
+            <input
+                type="number"
+                class="form-control"
+                [(ngModel)]="villa.occupancy"
+                name="occupancy">
+        </div>
+
+        <div class="mb-3">
+            <label>Sqft</label>
+            <input
+                type="number"
+                class="form-control"
+                [(ngModel)]="villa.sqft"
+                name="sqft">
+        </div>
+
+        <div class="mb-3">
+            <label>Image Url</label>
+            <input
+                type="text"
+                class="form-control"
+                [(ngModel)]="villa.imageUrl"
+                name="imageUrl">
+        </div>
+
+        <div class="mb-3">
+            <label>Amenity</label>
+            <input
+                type="text"
+                class="form-control"
+                [(ngModel)]="villa.amenity"
+                name="amenity">
+        </div>
+
+        <div class="mb-3">
+            <label>Details</label>
+            <textarea
+                class="form-control"
+                rows="4"
+                [(ngModel)]="villa.details"
+                name="details">
+            </textarea>
+        </div>
+
+        <div class="mb-3">
+            <label>Rate</label>
+            <input
+                type="number"
+                class="form-control"
+                [(ngModel)]="villa.rate"
+                name="rate">
+        </div>
+
+        <button class="btn btn-danger">
+            Save Villa
+        </button>
+
+    </form>
+
+</div>

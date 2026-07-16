@@ -1,0 +1,45 @@
+<div class="container my-5" *ngIf="villa">
+
+    <div class="row">
+
+        <div class="col-md-7">
+
+            <img
+                [src]="villa.imageUrl"
+                class="img-fluid rounded shadow">
+
+        </div>
+
+        <div class="col-md-5">
+
+            <h2>{{ villa.name }}</h2>
+
+            <h5 class="text-muted">
+                Occupancy : {{ villa.occupancy }}
+            </h5>
+
+            <h5 class="text-muted">
+                Area : {{ villa.sqft }} Sqft
+            </h5>
+
+            <h3 class="text-danger my-3">
+                ₹{{ villa.rate }} / Night
+            </h3>
+
+            <p>
+                {{ villa.details }}
+            </p>
+
+            <p>
+                {{ villa.amenity }}
+            </p>
+
+            <button class="btn btn-danger">
+                Book Now
+            </button>
+
+        </div>
+
+    </div>
+
+</div>

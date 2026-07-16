@@ -1,0 +1,17 @@
+.navbar{
+    background:#f8f3ea !important;
+}
+
+.navbar-brand{
+    font-size:30px;
+    font-weight:700;
+}
+
+.nav-link{
+    font-weight:500;
+}
+
+.btn-danger{
+    border-radius:8px;
+    padding:8px 18px;
+}
